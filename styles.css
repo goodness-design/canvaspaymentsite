@@ -1,0 +1,94 @@
+
+
+#box1 {
+  
+  background: linear-gradient(135deg, #18b7d4 0%, #3f67e8 35%, #6b2cff 68%, #5a44f2 100%);
+
+
+  width: 100%;
+  max-width: 800px;
+  min-height: 100px;
+  border-radius: 24px;
+  padding: 20px;
+  position: relative;
+ 
+}
+
+#man {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.word1 {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 54px;
+}
+
+.word2 {
+  font-size: 1.2rem;
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: rgb(243, 243, 243);
+}
+
+.word3 {
+  display: inline-block;
+  padding: 14px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 550;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(4px);
+}
+
+.pic1 {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.2));
+  display: block;
+  overflow: hidden;
+  object-fit: cover;
+  animation-direction: reverse;
+}
+
+
+#box2 {
+  background:
+    radial-gradient(circle at center, rgba(182, 73, 255, 0.55), transparent 32%),
+    linear-gradient(135deg, #5b2be0, #8a2cff 55%, #6a2df0);
+  width: 100%;
+  max-width: 800px;
+  min-height: 300px;
+  border-radius: 24px;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.word4 {
+  display: inline-block;
+  padding: 2px 5px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 200;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(4px);
+}
+
+
